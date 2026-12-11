@@ -1,0 +1,23 @@
+internal/controller/resourcefieldexport/late_crd_test.go
+  s_d297862675ef3a::t_3fd774dca5ef28 29
+  s_d297862675ef3a::t_58cd477a426c0a 1-28,30-118
+internal/controller/resourcefieldexport/controller.go
+  s_d297862675ef3a::t_58cd477a426c0a 46-48,51
+  s_d297862675ef3a::t_e1214bb036a795 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "dbc196e6c92d816218a41a3b6112b122dbd98c7a",
+  "prompts": {},
+  "sessions": {
+    "s_d297862675ef3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc91ab1-e223-4087-a21f-f9b757bb4283",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Leandro Mediza <leandro.mediza@glovoapp.com>"
+    }
+  }
+}
