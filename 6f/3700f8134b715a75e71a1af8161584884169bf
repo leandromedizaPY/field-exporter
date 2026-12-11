@@ -1,0 +1,21 @@
+internal/resourcemanager/resourcemanager_test.go
+  s_d297862675ef3a::t_4d822fac7d7c38 157-173
+internal/resourcemanager/resourcemanager.go
+  s_d297862675ef3a::t_4d822fac7d7c38 65-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6f3700f8134b715a75e71a1af8161584884169bf",
+  "prompts": {},
+  "sessions": {
+    "s_d297862675ef3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc91ab1-e223-4087-a21f-f9b757bb4283",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Leandro Mediza <leandro.mediza@glovoapp.com>"
+    }
+  }
+}
