@@ -1,0 +1,35 @@
+internal/resourcemanager/resourcemanager.go
+  s_d297862675ef3a::t_00b9ad5f682e77 7,27,54-55,57-67,69
+  s_d297862675ef3a::t_c994b8aba79ab0 31-32,35,39,97-103,106
+internal/resourcemanager/resourcemanager_test.go
+  s_d297862675ef3a::t_00b9ad5f682e77 6-7,78-90,104-118
+  s_d297862675ef3a::t_66f7bc65dd81d1 119-120
+  s_d297862675ef3a::t_c994b8aba79ab0 121-137,189-190
+internal/controller/resourcefieldexport/controller.go
+  s_d297862675ef3a::t_956beefc792192 48-49
+  s_d297862675ef3a::t_46ab3434731d62 22,24,29,31,33,36-37,39,46-47,179-208
+  s_d297862675ef3a::t_48049a64986ef7 175-178
+  s_d297862675ef3a::t_f78c7d3fd77905 34
+internal/controller/resourcefieldexport/watches_test.go
+  s_d297862675ef3a::t_f78c7d3fd77905 5,18,22-27,29-30,53-54,71
+  s_d297862675ef3a::t_46ab3434731d62 11,45-47,50-51,55,61-63,65-66,68-69,72-74
+  s_d297862675ef3a::t_d0dad861109349 1-4,6-10,12-17,19-21,28,31-44,48-49,52,56-60,64,67,70,75
+cmd/main.go
+  s_d297862675ef3a::t_c994b8aba79ab0 105-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "24aa12089df70cc8abaf1fef12de02fe8006bff3",
+  "prompts": {},
+  "sessions": {
+    "s_d297862675ef3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc91ab1-e223-4087-a21f-f9b757bb4283",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Leandro Mediza <leandro.mediza@glovoapp.com>"
+    }
+  }
+}
