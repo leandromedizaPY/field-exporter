@@ -1,0 +1,25 @@
+api/v1alpha1/webhook_suite_test.go
+  s_d297862675ef3a::t_3867f4ca668b6f 35,105
+  s_d297862675ef3a::t_7f9ded63f0f70e 106-107
+go.mod
+  s_d297862675ef3a::t_0122b25c0e9260 12
+api/v1alpha1/resourcefieldexport_webhook_test.go
+  s_d297862675ef3a::t_3867f4ca668b6f 4-5,8,10,72-107
+  s_d297862675ef3a::t_50cd38933dbea4 108-110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4cd62c45f8d8d91ddcd94d694fdd75c6f0a36502",
+  "prompts": {},
+  "sessions": {
+    "s_d297862675ef3a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2dc91ab1-e223-4087-a21f-f9b757bb4283",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Leandro Mediza <leandro.mediza@glovoapp.com>"
+    }
+  }
+}
